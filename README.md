@@ -1,5 +1,8 @@
-name:kavin krishna g
-ref no: 26002598
+NAME: Kavin krishna G
+
+REG NO: 26002598
+
+DATE: 01/12/2026
 # EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
