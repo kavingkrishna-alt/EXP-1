@@ -1,3 +1,5 @@
+name:kavin krishna g
+ref no: 26002598
 # EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
