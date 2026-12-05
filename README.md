@@ -37,8 +37,13 @@ b.  KCL:
 5.   Set the input voltage to a value between 0V to 30V.
 6.   Record the voltage values shown in the ammeter connected to each resistor.
 7.   Take readings for different values of input voltage and tabulate them. 
+
 CIRCUIT DIAGRAM:
+<img width="1600" height="1417" alt="ex 1 page 1" src="https://github.com/user-attachments/assets/5818a67a-5200-42d2-a8e8-92158e568043" />
+
 CIRCUIT DIAGRAM:
+<img width="1600" height="1366" alt="ex 1 pg 2" src="https://github.com/user-attachments/assets/2f0c3fb8-35aa-4d9c-a56e-bd36d505ee32" />
+
 a.   KVL:
 <img width="963" height="687" alt="Screenshot 2026-10-12 184321" src="https://github.com/user-attachments/assets/d8c0c8cc-d04c-4a62-b21f-d151a4113284" />
 b.  KCL:
